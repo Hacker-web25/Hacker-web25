@@ -28,7 +28,7 @@ I don't want to just learn technology — I want to use it to create things that
 ## 💡 Things I've Built
 
 <div align="center">
-<sub>Ranked by commits. The counts below are live, so the order is the real order of effort.</sub>
+<sub>Live products first, then ranked by commits. The commit counts update by themselves.</sub>
 </div>
 
 <br/>
@@ -54,12 +54,49 @@ I don't want to just learn technology — I want to use it to create things that
   </tr>
 </table>
 
+<!-- Pravesh: hackathon project -->
+<table>
+  <tr>
+    <td>
+      <a href="https://webvision-2-0.onrender.com/"><img src="pravesh-home.jpg" alt="Pravesh home page: Arrive in India ready, with a 3D globe" width="100%" /></a>
+      <h3>🥈 Pravesh</h3>
+      <img src="https://img.shields.io/badge/WebVision%202.0-2nd%20place-b0b8c1?style=flat-square" alt="WebVision 2.0, 2nd place" />
+      <img src="https://img.shields.io/badge/status-live-2ea44f?style=flat-square" alt="Live" />
+      <p><i>An unofficial companion to India's e-Visa. Arrive in India ready.</i></p>
+      <p>Our entry for the <b>WebVision 2.0</b> hackathon, where it secured <b>2nd place</b>.</p>
+      <p><a href="https://webvision-2-0.onrender.com/"><b>🔗 Live demo →</b></a></p>
+      <p>
+        <b>The idea.</b> Getting into India depends on your passport, the airport you land at and why you are travelling, and the application has a published spec for your photo and passport scan. Pravesh does the planning and the prep first, so you apply on the official site once, with everything ready.
+      </p>
+      <p><b>What it does</b></p>
+      <ul>
+        <li>🧭 <b>Finds your route.</b> Pick a passport, an airport and a purpose, and it tells you whether you need an e-Visa or can get a visa on arrival, showing the rule it used and the date that rule was last checked.</li>
+        <li>❓ <b>Asks the late questions early.</b> The official form saves some questions for the end, and the answers change what you need. Pravesh asks them up front so the plan is right from the start.</li>
+        <li>📄 <b>Fixes your documents.</b> Your photo and passport scan are brought to the published spec, and they are read on your own device.</li>
+        <li>🗓️ <b>Builds your trip dashboard.</b> Your key dates, such as the e-Arrival Card that must be filed within 72 hours of landing, with days left and a checklist you can copy.</li>
+        <li>💬 <b>Ask Pravesh.</b> An AI assistant that answers from sourced rules. Add your approval email and a passport photo and it checks them and fills your dashboard, or tell it what you are bringing and ask what to do next.</li>
+      </ul>
+      <p><b>Built to be trusted</b></p>
+      <ul>
+        <li>🔒 <b>Private by design.</b> Documents are read on the device. Only check results and your plan go to the AI, never your passport details.</li>
+        <li>✅ <b>Clear about its limits.</b> It is unofficial and not affiliated with the Government of India. It does not submit applications or take payments, so you apply on the official site.</li>
+      </ul>
+      <p>
+        <a href="https://webvision-2-0.onrender.com/"><img src="pravesh-entry-plan.jpg" alt="Pravesh entry plan: pick a passport and an airport and get a visa on arrival or e-Visa plan with your dates" width="49%" /></a>
+        <a href="https://webvision-2-0.onrender.com/"><img src="pravesh-assistant.jpg" alt="Ask Pravesh, the AI assistant that answers from sourced rules, beside a 3D passport stamp" width="49%" /></a>
+      </p>
+      <a href="https://webvision-2-0.onrender.com/"><b>🔗 Live demo →</b></a>
+      <!-- TODO: add the repo link and stack badges, for example: · <a href="https://github.com/Hacker-web25/REPO_NAME"><b>View the code →</b></a> -->
+    </td>
+  </tr>
+</table>
+
 <!-- Runners-up -->
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Hacker-web25/FocusGuard"><img src="focusguard.svg" alt="FocusGuard preview" width="100%" /></a>
-      <h3>🥈 FocusGuard</h3>
+      <h3>🥉 FocusGuard</h3>
       <img src="https://img.shields.io/github/commit-activity/t/Hacker-web25/FocusGuard?label=commits&style=flat-square&color=3fb950" alt="FocusGuard commits" />
       <p>An Android app that puts a countdown overlay in front of distracting apps like Instagram, with a task and goals manager behind it.</p>
       <p>
@@ -71,7 +108,7 @@ I don't want to just learn technology — I want to use it to create things that
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Hacker-web25/gym-booking"><img src="gym-booking.svg" alt="gym-booking preview" width="100%" /></a>
-      <h3>🥉 gym-booking</h3>
+      <h3>4. gym-booking</h3>
       <img src="https://img.shields.io/github/commit-activity/t/Hacker-web25/gym-booking?label=commits&style=flat-square&color=3fb950" alt="gym-booking commits" />
       <p>A web app for booking gym slots.</p>
       <!-- TODO: add the stack badges and one more line on what it does (e.g. how slots are managed). -->
@@ -81,7 +118,7 @@ I don't want to just learn technology — I want to use it to create things that
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Hacker-web25/api-gateway"><img src="api-gateway.svg" alt="api-gateway preview" width="100%" /></a>
-      <h3>4. api-gateway</h3>
+      <h3>5. api-gateway</h3>
       <img src="https://img.shields.io/github/commit-activity/t/Hacker-web25/api-gateway?label=commits&style=flat-square&color=3fb950" alt="api-gateway commits" />
       <p>An API gateway that counts requests per user in Redis and rate limits anyone who sends too many.</p>
       <p>
@@ -89,14 +126,6 @@ I don't want to just learn technology — I want to use it to create things that
         <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
       </p>
       <a href="https://github.com/Hacker-web25/api-gateway"><b>View the code →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Hacker-web25/hiringbrief"><img src="hiringbrief.svg" alt="hiringbrief preview" width="100%" /></a>
-      <h3>5. hiringbrief</h3>
-      <img src="https://img.shields.io/github/commit-activity/t/Hacker-web25/hiringbrief?label=commits&style=flat-square&color=6e7681" alt="hiringbrief commits" />
-      <p>Just started. The first commit is in and more is on the way.</p>
-      <!-- TODO: replace with one line on what hiringbrief is meant to do. -->
-      <a href="https://github.com/Hacker-web25/hiringbrief"><b>View the code →</b></a>
     </td>
   </tr>
 </table>
